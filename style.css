@@ -1,0 +1,134 @@
+/* إعدادات الصفحة والخطوط */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* خلفية متدرجة عصرية */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    direction: rtl;
+    text-align: right;
+}
+
+/* الصندوق الرئيسي */
+.container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 500px;
+    transition: transform 0.3s;
+}
+
+.container:hover {
+    transform: translateY(-5px); /* حركة بسيطة عند التمرير */
+}
+
+h1 {
+    color: #333;
+    font-size: 24px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* حقل الإدخال */
+#arabicNameInput {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 2px solid #eee;
+    border-radius: 10px;
+    box-sizing: border-box;
+    font-size: 16px;
+    text-align: right;
+    transition: border-color 0.3s;
+}
+
+#arabicNameInput:focus {
+    border-color: #764ba2;
+    outline: none;
+}
+
+/* زر التحويل */
+#convertButton {
+    width: 100%;
+    padding: 15px;
+    /* لون متدرج للزر */
+    background: linear-gradient(to right, #11998e, #38ef7d);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(56, 239, 125, 0.3);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#convertButton:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 20px rgba(56, 239, 125, 0.4);
+}
+
+/* صندوق النتيجة */
+.result-box {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    border-right: 5px solid #11998e;
+}
+
+.result-box label {
+    display: block;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* تنسيق النتيجة وزر النسخ */
+.output-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+#englishNameOutput {
+    font-size: 20px;
+    color: #2c3e50;
+    font-weight: bold;
+    direction: ltr;
+    text-align: left;
+    margin: 0;
+    flex-grow: 1;
+}
+
+#copyButton {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-right: 10px;
+    transition: background-color 0.3s;
+}
+
+#copyButton:hover {
+    background-color: #5a6268;
+}
